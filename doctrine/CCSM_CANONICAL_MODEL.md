@@ -1,0 +1,67 @@
+SPDX-License-Identifier: HPD-SPEECH-FREE-USE-BOUNDARY
+
+CCSM CANONICAL MODEL
+====================
+
+Status: CANONICAL · FINAL (TEXT) · DOCUMENTATION-ONLY
+
+0. Scope
+--------
+CCSM is a constitutional-security mapping model. It describes modules
+for analyzing institutional data-handling, custody, and governance
+risks using U.S. constitutional principles. CCSM does not provide legal
+advice, enforcement, or services.
+
+1. Modules (non-exhaustive, stable set)
+--------------------------------------
+
+M1. Anti-Laundering Structural Rule
+- Institutions may not evade constitutional limits by routing sensitive
+  collection, scoring, or surveillance through proxies (foreign states,
+  offshore vendors, private contractors, or indirect pipelines).
+
+M2. First Amendment Safeguard
+- Systems that chill speech, association, or lawful inquiry through
+  opaque monitoring or punitive visibility controls create a rights-risk
+  condition requiring heightened transparency and due process.
+
+M3. Data-as-Property Integration (Fifth Amendment)
+- Digital, biometric, and physical custody records may be treated as
+  private property interests for due process analysis.
+- Indefinite retention without lawful basis is a deprivation risk.
+
+M4. Trial-Integrity Safeguard (Sixth and Seventh Amendments)
+- Secret, foreign-proxied, or unchallengeable evidence pipelines create
+  confrontation and fairness risk.
+- Custody and provenance must be auditable and contestable.
+
+M5. Anti-Cruelty Constraint (Eighth Amendment)
+- The model must not be weaponized for punitive scoring, predictive
+  punishment, or algorithmic cruelty.
+- Disproportionate, unappealable harm signals a constitutional-risk mode.
+
+M6. Retained Rights and Limited Powers (Ninth and Tenth Amendments)
+- Rights not explicitly surrendered are retained by the people.
+- Governance designs should not centralize authority by default.
+
+2. Output type (what CCSM produces)
+-----------------------------------
+CCSM produces:
+- a vocabulary of modules
+- a checklist of constitutional risk conditions
+- documentation mappings to operational standards (e.g., HPD)
+- non-binding references for counsel to evaluate
+
+CCSM does not produce:
+- enforcement actions
+- official determinations
+- certifications
+- punitive remedies
+
+3. Record posture (documentation)
+--------------------------------
+When CCSM is used in institutional settings, it should be documented as:
+- a non-binding analysis layer
+- an accountability aid
+- a record of reasoning (not an order)
+

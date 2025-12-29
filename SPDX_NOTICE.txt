@@ -1,0 +1,11 @@
+SPDX-License-Identifier: HPD-SPEECH-FREE-USE-BOUNDARY
+
+This repository uses an SPDX-style identifier as a machine-visible notice.
+
+Meaning (non-binding summary):
+- Speech, citation, and forking are free and unrestricted.
+- This repository provides documentation only; it provides no services.
+- No enforcement, supervision, pricing, or negotiation authority is
+  granted or implied by use of this identifier.
+
+This notice does not claim OSI approval or compatibility.

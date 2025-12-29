@@ -1,0 +1,67 @@
+SPDX-License-Identifier: HPD-SPEECH-FREE-USE-BOUNDARY
+
+=====================================================================
+CONSTITUTIONAL SECURITY MODEL (CCSM)
+ASCII LICENSE & USE NOTICE
+=====================================================================
+
+STATUS: CANONICAL · NON-PROPRIETARY · DECLARATIVE
+
+---------------------------------------------------------------------
+1. GRANT OF PERMISSION (SPEECH)
+---------------------------------------------------------------------
+
+Permission is hereby granted, free of charge, to any person or
+institution obtaining a copy of this repository and associated
+documentation files (the "Model"), to read, copy, cite, publish,
+fork, modify, translate, and distribute the Model for purposes of:
+
+- public discourse
+- academic study
+- policy analysis
+- legislative reference
+- critique or rejection
+
+No permission, fee, registration, or reporting is required for these
+activities.
+
+---------------------------------------------------------------------
+2. OPERATIONAL RELIANCE (USE)
+---------------------------------------------------------------------
+
+If an institution chooses to integrate the Model into a decision-
+bearing workflow (including governance, auditing, procurement, or
+rights-impacting administration), that choice is an institutional act.
+
+The Model itself does not provide services, tools, or operators.
+Any operational program remains the responsibility of the institution.
+
+---------------------------------------------------------------------
+3. NO ENFORCEMENT / NO SUPERVISION
+---------------------------------------------------------------------
+
+This repository does not:
+- certify or appoint personnel
+- supervise operators
+- enforce compliance
+- audit institutions
+- initiate legal or regulatory action
+
+Deviation from any described posture is not "illegal" under CCSM.
+Deviation is simply documented or observable in institutional records.
+
+---------------------------------------------------------------------
+4. DISCLAIMER OF WARRANTY
+---------------------------------------------------------------------
+
+THE MODEL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHORS OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE MODEL OR FROM
+OPERATIONAL RELIANCE CHOICES MADE BY ADOPTING INSTITUTIONS.
+
+---------------------------------------------------------------------
+END OF LICENSE
+=====================================================================
