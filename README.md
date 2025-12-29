@@ -1,3 +1,7 @@
+
+# constitutional-security-model
+
+(CCSM canonical archive (documentation-only, non-enforcing))
 SPDX-License-Identifier: HPD-SPEECH-FREE-USE-BOUNDARY
 
 CONSTITUTIONAL SECURITY MODEL (CCSM)
@@ -63,3 +67,7 @@ To verify this archive locally after cloning:
 
   sha256sum -c ARCHIVE_HASHES.txt
 
+
+=======
+845a3cb (CCSM canonical archive (documentation-only, non-enforcing))
+fe45b77 (CCSM canonical archive (documentation-only, non-enforcing))
