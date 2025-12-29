@@ -65,3 +65,33 @@ When CCSM is used in institutional settings, it should be documented as:
 - an accountability aid
 - a record of reasoning (not an order)
 
+
+Addenda (explicit constitutional anchors)
+----------------------------------------
+
+M7 Republican Guarantee / Article IV
+- Governance systems that materially impair republican accountability
+  (e.g., unreviewable proxy scoring regimes, hidden decision pipelines,
+  or non-contestable administrative truth layers) create an Article IV
+  risk condition.
+- The concern is structural: power exercised without transparent,
+  contestable responsibility.
+
+M8 Anti-Cruelty Constraint (Eighth Amendment)
+- The model must not be used to impose punitive, disproportionate, or
+  unappealable harm through automated scoring or administrative
+  classification.
+- Where severe consequences attach (loss of liberty, livelihood, or
+  essential access), due process and humane constraints must increase.
+
+M9 Retained Rights (Ninth Amendment)
+- Rights not enumerated are retained by the people.
+- Absence of explicit enumeration is not permission for indefinite
+  extraction, retention, or coercive scoring architectures.
+
+M10 Limited Powers / Anti-Commandeering (Tenth Amendment)
+- Powers not delegated to the federal government are reserved to the
+  states or the people.
+- The model discourages centralized, compulsory data authority by
+  default; governance should remain limited, explicit, and contestable.
+
